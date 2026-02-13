@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Para Ti 💖</title>
+</head>
+<body style="text-align:center; font-family:Arial; margin-top:150px;">
+
+  <h2>❤️ ¿Quieres ser mi San Valentín? ❤️</h2>
+  <p>Con cariño, de alguien que te quiere mucho 💕</p>
+
+  <button onclick="alert('¡Siii! 💖 Prometo hacerte muy feliz 🌹')">
+    Sí 💘
+  </button>
+
+</body>
+</html>
+
